@@ -4,20 +4,16 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Jean Vergaças <jvergacas@gmail.com>, 2020
-# Cédric Anne, 2021
-# Matheus Rafael, 2023
-# Diego Nobre <diego@koruma.com.br>, 2023
-# Eduardo Mozart de Oliveira <eduardomozart182@gmail.com>, 2024
+# Diego Nobre <diego@koruma.com.br>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-24 03:32+0000\n"
+"POT-Creation-Date: 2026-12-04 00:02+0000\n"
 "PO-Revision-Date: 2020-10-15 13:49+0000\n"
-"Last-Translator: Eduardo Mozart de Oliveira <eduardomozart182@gmail.com>, 2024\n"
+"Last-Translator: Diego Nobre <diego@koruma.com.br>, 2026\n"
 "Language-Team: Portuguese (Brazil) (https://app.transifex.com/teclib/teams/28042/pt_BR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -27,174 +23,173 @@ msgstr ""
 
 #: templates/application_form_extra.html.twig
 msgid "Callback url"
-msgstr "URL de callback"
+msgstr "URL de retorno"
 
-#: front/authorization.process.php:43
-#, php-format
-msgid "Authorization failed with error: %s"
-msgstr "Falha na autorização com erro: %s"
-
-#: front/authorization.process.php:53
-msgid "Unable to verify authorization code"
-msgstr "Não é possível verificar o código de autorização"
-
-#: front/authorization.process.php:55
-msgid "Unable to get authorization code"
-msgstr "Incapaz de obter código de autorização"
-
-#: front/authorization.process.php:58
-msgid "Unable to save authorization code"
-msgstr "Incapaz de salvar código de autorização"
-
-#: inc/application.class.php:45 setup.php:102
-msgid "OAuth IMAP"
-msgid_plural "OAuth IMAP"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-
-#: inc/application.class.php:89 inc/application.class.php:123
-msgid "Oauth provider"
-msgstr "Provedor OAuth"
-
-#: inc/application.class.php:95 inc/application.class.php:132
-msgid "Client ID"
-msgstr "ID do Cliente"
-
-#: inc/application.class.php:101
-msgid "Client secret"
-msgstr "Segredo do cliente"
-
-#: inc/application.class.php:107 inc/application.class.php:140
-msgid "Tenant ID"
-msgstr "ID do Cliente"
-
-#: inc/application.class.php:184
-msgid "Developer help for this provider"
-msgstr "Ajuda do desenvolvedor para este provedor"
-
-#: inc/application.class.php:345
-msgid "Name cannot be empty"
-msgstr "O nome não pode ser vazio"
-
-#: inc/application.class.php:354
-msgid "Invalid provider"
-msgstr "Provedor inválido"
-
-#: inc/mailcollectorfeature.class.php:354
+#: inc/mailcollectorfeature.class.php:361
 #, php-format
 msgid "Mail receiver \"%s\" has been updated."
-msgstr "O receptor de e-mail \"%s\" foi atualizado."
+msgstr "O destinatário de e-mail \"%s\" foi atualizado."
 
-#: inc/mailcollectorfeature.class.php:382
+#: inc/mailcollectorfeature.class.php:389
 #, php-format
 msgid "Mail receiver \"%s\" has been deactivated."
-msgstr "O receptor de e-mail \"%s\" foi desativado."
+msgstr "O destinatário de e-mail \"%s\" foi desativado."
 
-#: inc/mailcollectorfeature.class.php:444
+#: inc/mailcollectorfeature.class.php:451
 msgid "No associated receivers."
-msgstr "Sem receptores associados."
+msgstr "Nenhum receptor associado."
 
-#: inc/mailcollectorfeature.class.php:447
+#: inc/mailcollectorfeature.class.php:454
 msgid "Name"
 msgstr "Nome"
 
-#: inc/mailcollectorfeature.class.php:448
+#: inc/mailcollectorfeature.class.php:455
 msgid "Connection string"
 msgstr "String de conexão"
 
-#: inc/mailcollectorfeature.class.php:449
+#: inc/mailcollectorfeature.class.php:456
 msgid "Login"
 msgstr "Login"
 
-#: inc/mailcollectorfeature.class.php:450
+#: inc/mailcollectorfeature.class.php:457
 msgid "Is active ?"
 msgstr "Está ativo?"
 
-#: inc/authorization.class.php:76
+#: inc/authorization.class.php:81
 msgid "Oauth authorization"
 msgid_plural "Oauth authorizations"
-msgstr[0] "Autorização Oauth"
-msgstr[1] "Autorizações Oauth"
+msgstr[0] "Autorização OAuth"
+msgstr[1] "Autorizações OAuth"
 msgstr[2] "Autorizações OAuth"
 
-#: inc/authorization.class.php:128
+#: inc/authorization.class.php:132
 msgid "Create an authorization"
-msgstr "Crie uma autorização"
+msgstr "Criar uma autorização"
 
-#: inc/authorization.class.php:138
+#: inc/authorization.class.php:142
 msgid "No authorizations."
 msgstr "Sem autorizações."
 
-#: inc/authorization.class.php:142 inc/authorization.class.php:201
-#: inc/authorization.class.php:258
+#: inc/authorization.class.php:146 inc/authorization.class.php:204
+#: inc/authorization.class.php:260
 msgid "Email"
 msgstr "E-mail"
 
-#: inc/authorization.class.php:159
+#: inc/authorization.class.php:163
 msgid "Connection diagnostic"
 msgstr "Diagnóstico de conexão"
 
-#: inc/authorization.class.php:164
+#: inc/authorization.class.php:168
 msgid "Diagnose"
 msgstr "Diagnosticar"
 
-#: inc/authorization.class.php:168
+#: inc/authorization.class.php:172
 msgid "Update"
 msgstr "Atualizar"
 
-#: inc/authorization.class.php:176
+#: inc/authorization.class.php:179
 msgid "Delete"
 msgstr "Excluir"
 
-#: inc/authorization.class.php:273
+#: inc/authorization.class.php:275
 msgid "Server host"
-msgstr "Host do servidor"
+msgstr "Servidor host"
 
-#: inc/authorization.class.php:285
+#: inc/authorization.class.php:287
 msgid "Server port"
 msgstr "Porta do servidor"
 
-#: inc/authorization.class.php:303
+#: inc/authorization.class.php:305
 msgid "Security level"
 msgstr "Nível de segurança"
 
-#: inc/authorization.class.php:310
+#: inc/authorization.class.php:312
 msgid "SSL"
 msgstr "SSL"
 
-#: inc/authorization.class.php:311
+#: inc/authorization.class.php:313
 msgid "SSL + TLS"
 msgstr "SSL + TLS"
 
-#: inc/authorization.class.php:321
+#: inc/authorization.class.php:323
 msgid "Timeout"
-msgstr "Timeout"
+msgstr "Tempo esgotado"
 
-#: inc/authorization.class.php:340
+#: inc/authorization.class.php:342
 msgid "Refresh connection diagnostic"
 msgstr "Atualizar diagnóstico de conexão"
 
-#: inc/authorization.class.php:353
+#: inc/authorization.class.php:355
 msgid ""
 "Diagnostic log contains sensitive information, such as the access token."
 msgstr ""
-"O log de diagnóstico contém informações confidenciais, como o token de "
-"acesso."
+"O log de diagnóstico contém informações sensíveis, como o token de acesso."
 
-#: inc/authorization.class.php:374
+#: inc/authorization.class.php:376
 #, php-format
 msgid "Unexpected error: %s"
 msgstr "Erro inesperado: %s"
 
-#: inc/authorization.class.php:461
+#: inc/authorization.class.php:463
 #, php-format
 msgid "Unable to obtain access token from provider: %s"
-msgstr ""
+msgstr "Não foi possível obter o token de acesso do provedor: %s"
 
-#: inc/authorization.class.php:473
+#: inc/authorization.class.php:475
 msgid "The authenticated account does not expose an email address"
-msgstr ""
+msgstr "A conta autenticada não expõe um endereço de e-mail."
+
+#: inc/application.class.php:45 setup.php:102
+msgid "OAuth IMAP"
+msgid_plural "OAuth IMAP"
+msgstr[0] "OAuth IMAP"
+msgstr[1] "OAuth IMAP"
+msgstr[2] "OAuth IMAP"
+
+#: inc/application.class.php:94 inc/application.class.php:128
+msgid "Oauth provider"
+msgstr "Provedor OAuth"
+
+#: inc/application.class.php:100 inc/application.class.php:137
+msgid "Client ID"
+msgstr "ID do cliente"
+
+#: inc/application.class.php:106
+msgid "Client secret"
+msgstr "Segredo do cliente"
+
+#: inc/application.class.php:112 inc/application.class.php:145
+msgid "Tenant ID"
+msgstr "ID do locatário"
+
+#: inc/application.class.php:189
+msgid "Developer help for this provider"
+msgstr "Ajuda para desenvolvedores referente a este provedor"
+
+#: inc/application.class.php:350
+msgid "Name cannot be empty"
+msgstr "O nome não pode estar vazio"
+
+#: inc/application.class.php:359
+msgid "Invalid provider"
+msgstr "Provedor inválido"
+
+#: front/authorization.process.php:43
+#, php-format
+msgid "Authorization failed with error: %s"
+msgstr "A autorização falhou com o erro: %s"
+
+#: front/authorization.process.php:53
+msgid "Unable to verify authorization code"
+msgstr "Não foi possível verificar o código de autorização"
+
+#: front/authorization.process.php:55
+msgid "Unable to get authorization code"
+msgstr "Não foi possível obter o código de autorização"
+
+#: front/authorization.process.php:58
+msgid "Unable to save authorization code"
+msgstr "Não foi possível salvar o código de autorização"
 
 #: ajax/dropdownAuthorization.php:49
 msgid "Create authorization for another user"
