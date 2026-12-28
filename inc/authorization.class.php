@@ -173,8 +173,6 @@ class PluginOauthimapAuthorization extends CommonDBChild
 JAVASCRIPT);
         }
 
-        $csrf_token = Session::getNewCSRFToken();
-
         echo '<table class="table table-striped table-hover my-4">';
         if ($total === 0) {
             echo '<tbody><tr><th>' . __s('No authorizations.', 'oauthimap') . '</th></tr></tbody>';
@@ -204,10 +202,6 @@ JAVASCRIPT);
                 echo '</a>';
                 echo ' ';
                 echo '<form method="POST" action="' . self::getFormURL() . '" style="display:inline-block;">';
-<<<<<<< HEAD
-=======
-                echo Html::hidden('_glpi_csrf_token', ['value' => $csrf_token]);
->>>>>>> 085b5c1 (fix(perf): paginate OAuth authorizations and mail collectors lookups (#184))
                 echo Html::hidden('id', ['value' => $row['id']]);
                 echo '<button type="submit" class="btn btn-primary btn-sm" name="delete" value="1">';
                 echo '<i class="fas fa-trash-alt"></i> ';
